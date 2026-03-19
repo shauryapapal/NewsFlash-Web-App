@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfcfc;
+    color: #2d3436;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Nav Alignment */
+nav {
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.company-logo img { height: 35px; }
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #636e72;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.home-btn {
+    background: #2294ed;
+    color: #fff !important;
+    padding: 10px 25px;
+    border-radius: 4px; /* Systematic square-ish look */
+    font-weight: 600;
+}
+
+.content-block {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    margin-bottom: 80px;
+    align-items: start;
+}
+
+.block-label {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    color: #2294ed;
+    border-left: 3px solid #2294ed;
+    padding-left: 15px;
+}
+
+.highlight {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* Grid Pillars */
+.system-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 100px;
+}
+
+.system-card {
+    background: #fff;
+    padding: 40px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.system-card:hover {
+    border-color: #2294ed;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card-num {
+    font-size: 40px;
+    font-weight: 700;
+    color: rgba(34, 148, 237, 0.1);
+    margin-bottom: 10px;
+}
+
+.system-card h3 { margin-bottom: 15px; font-size: 18px; }
+.system-card p { font-size: 14px; color: #636e72; }
+
+footer {
+    padding: 50px 0;
+    text-align: center;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #b2bec3;
+}
+
+@media (max-width: 768px) {
+    .content-block, .system-grid { grid-template-columns: 1fr; }
+    .hero-section h1 { font-size: 2rem; }
+}
+
+
+/* This pushes the entire main content down from the Navbar */
+main.container {
+    padding-top: 10px; /* Adjust this value (80px to 120px) to your liking */
+    margin-bottom: 80px; /* Optional: adds space before the footer */
+}
+
+/* Ensure the content block itself has a bit more vertical gap */
+.content-block {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    align-items: start;
+}
